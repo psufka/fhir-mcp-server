@@ -1,0 +1,51 @@
+{
+  "name": "fhir-mcp-server",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "MCP server providing live, interactive FHIR R4 API access via SMART on FHIR. Full CRUD, search, and operations against any FHIR endpoint.",
+  "main": "dist/server.js",
+  "bin": {
+    "fhir-mcp-server": "./dist/server.js",
+    "fhir-mcp-auth": "./dist/auth/cli.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 dist/server.js dist/auth/cli.js",
+    "start": "node dist/server.js",
+    "auth": "node dist/auth/cli.js",
+    "dev": "tsc -w",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.8.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "typescript": "^5.3.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/psufka/fhir-mcp-server.git"
+  },
+  "homepage": "https://github.com/psufka/fhir-mcp-server",
+  "keywords": [
+    "fhir",
+    "mcp",
+    "claude",
+    "smart-on-fhir",
+    "healthcare",
+    "ehr",
+    "ai",
+    "clinical",
+    "interoperability",
+    "hl7"
+  ],
+  "author": {
+    "name": "Paul Sufka",
+    "email": "psufka@gmail.com"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
