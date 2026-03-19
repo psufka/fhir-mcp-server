@@ -9,14 +9,14 @@
     "fhir-mcp-auth": "./dist/auth/cli.js"
   },
   "scripts": {
-    "build": "tsc && chmod 755 dist/server.js dist/auth/cli.js",
+    "build": "NODE_OPTIONS='--max-old-space-size=8192' tsc && chmod 755 dist/server.js dist/auth/cli.js",
     "start": "node dist/server.js",
     "auth": "node dist/auth/cli.js",
     "dev": "tsc -w",
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.8.0",
+    "@modelcontextprotocol/sdk": "1.8.0",
     "zod": "^3.22.4"
   },
   "devDependencies": {
