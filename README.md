@@ -1,5 +1,7 @@
 # fhir-mcp-server
 
+**v0.1.0-beta** (untested)
+
 MCP server that gives AI agents live, interactive access to the full FHIR R4 API via SMART on FHIR.
 
 Unlike existing FHIR MCP servers that download a snapshot and query it locally, this server maintains a live connection to the FHIR endpoint. Claude (or any MCP client) can search, read, create, update, and delete FHIR resources in real-time — with human-in-the-loop confirmation for all write operations.
